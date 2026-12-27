@@ -2,6 +2,8 @@
 
 **Future AGI Hacks · Track 01: Real business problems**
 
+**Live demo:** https://jprx.is-a.dev/warungguard/ · **Video (2:41):** https://jprx.is-a.dev/warungguard/warungguard-demo.mp4
+
 > Every other agent asks the LLM to be honest. WarungGuard makes a dishonest
 > number impossible to send.
 

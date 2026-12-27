@@ -50,11 +50,18 @@ SDK needs a free account key — pending, not claimed.
    impossible, not unlikely; if the model dies, the deterministic engine answers.
    That's an agent that doesn't hallucinate — with receipts."
 
-## Still needed before submit (parent/browser)
+## Links (live, verified 27 Dec 2026)
 
-1. Register before **1 Jan 2027 01:29 WIB** (fee $0); submit before **8 Jan 01:29 WIB**.
-2. Free Future AGI cloud account → `FI_API_KEY`/`FI_SECRET_KEY` (mode-600 file),
-   then push eval/traces via `futureagi` SDK to Observe and screenshot it.
-3. Host demo.html + src/ publicly (static) and put the link in the submission;
-   record the 3-minute demo video from the script above.
+- Demo: https://jprx.is-a.dev/warungguard/
+- Repo: https://github.com/claracare101-prog/warungguard
+- Video (2:41, narrated): https://jprx.is-a.dev/warungguard/warungguard-demo.mp4
+
+## Status / still needed before submit
+
+1. ~~Register~~ **Registered fee $0** 27 Dec, team WarungGuard101 (see STATUS.md);
+   submit before **8 Jan 2027 01:29 WIB** (guards: decision 7 Jan 23:29, safety 8 Jan 00:29).
+2. Future AGI cloud is **waitlist** (account made, access not open, waitlist form sent).
+   Daily email guard installed; when access opens: API key mode-600, push eval/traces
+   to Observe, screenshot, add to submission. Not claimed until done.
+3. ~~Host demo + record video~~ Done 27 Dec (links above).
 4. Prize split is unpublished — do not state a 1st-prize figure anywhere.
